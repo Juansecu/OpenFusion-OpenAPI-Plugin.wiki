@@ -1,0 +1,26 @@
+OpenFusion OpenAPI Plugin is currently in its early stages. This page shows the current state of OpenFusion OpenAPI Plugin:
+
+## Accounts
+
+| Feature                         | Method         | Support |
+| ------------------------------- | -------------- | ------- |
+| Delete account                  | API request    | ❌     |
+| Delete account                  | User interface | ❌     |
+| Email verification              | API request    | ✅     |
+| Login                           | API request    | ✅     |
+| Login                           | User interface | ❌     |
+| Register                        | API request    | ✅     |
+| Register                        | User interface | ✅     |
+| Reset password                  | API request    | ❌     |
+| Reset password                  | User interface | ❌     |
+| Update email address            | API request    | ✅     |
+| Update email address            | User interface | ❌     |
+| Update password                 | API request    | ❌     |
+| Update password                 | User interface | ❌     |
+
+## Players
+
+| Feature                         | Method         | Support |
+| ------------------------------- | -------------- | ------- |
+| Import/export data              | API request    | ❌     |
+| Import/export data              | User interface | ❌     |
