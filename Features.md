@@ -16,7 +16,7 @@ OpenFusion OpenAPI Plugin is currently in its early stages. This page shows the 
 | Reset password                  | User interface | ❌     |
 | Update email address            | API request    | ✅     |
 | Update email address            | User interface | ✅     |
-| Update password                 | API request    | ❌     |
+| Update password                 | API request    | ✅     |
 | Update password                 | User interface | ❌     |
 
 ## Players
