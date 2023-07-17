@@ -5,7 +5,7 @@ OpenFusion OpenAPI Plugin is currently in its early stages. This page shows the 
 | Feature                         | Method         | Support |
 | ------------------------------- | -------------- | ------- |
 | Delete account                  | API request    | ✅     |
-| Delete account                  | User interface | ❌     |
+| Delete account                  | User interface | ✅     |
 | Email verification              | API request    | ✅     |
 | Forgot password                 | API request    | ✅     |
 | Login                           | API request    | ✅     |
