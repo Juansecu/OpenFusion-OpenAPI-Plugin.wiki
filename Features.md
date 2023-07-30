@@ -14,7 +14,7 @@ OpenFusion OpenAPI Plugin is currently in its early stages. This page shows the 
 | Logout                          | User interface | ✅     |
 | Register                        | API request    | ✅     |
 | Register                        | User interface | ✅     |
-| Reset password                  | User interface | ❌     |
+| Reset password                  | User interface | ✅     |
 | Update email address            | API request    | ✅     |
 | Update email address            | User interface | ✅     |
 | Update password                 | API request    | ✅     |
