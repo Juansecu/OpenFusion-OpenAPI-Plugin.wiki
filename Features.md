@@ -26,3 +26,5 @@ OpenFusion OpenAPI Plugin is currently in its early stages. This page shows the 
 | ------------------------------- | -------------- | ------- |
 | Import/export data              | API request    | ❌     |
 | Import/export data              | User interface | ❌     |
+
+**Note:** User interface is not responsive at this moment, so it is not recommended to access it using a low size screen like a phone.
